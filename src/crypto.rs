@@ -2,10 +2,15 @@
 //! `crate::crypto::entropy`.
 
 pub mod entropy {
-    /// Fill `buf` with deterministic pseudo-entropy (xorshift64*).
-    /// Model implementation — production uses RDRAND/RDSEED or
-    /// SigmaOS-entropy pool.
+    /// Fill `buf` with OS entropy (/dev/urandom), falling back to a
+    /// deterministic xorshift64* stream only if the OS source is unavailable.
     pub fn get_entropy_bytes(buf: &mut [u8]) {
+        use std::io::Read;
+        if let Ok(mut f) = std::fs::File::open("/dev/urandom") {
+            if f.read_exact(buf).is_ok() {
+                return;
+            }
+        }
         let mut s = 0x9e37_79b9_7f4a_7c15u64;
         for chunk in buf.chunks_mut(8) {
             s ^= s >> 12;

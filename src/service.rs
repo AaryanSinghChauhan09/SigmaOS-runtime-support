@@ -1,13 +1,15 @@
 use crate::config::Config;
 use crate::error::{ComponentError, Result};
+use serde::{Deserialize, Serialize};
 
-#[derive(Debug, Clone, PartialEq)]
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub enum ServiceStatus {
     Stopped,
     Running,
     Failed(String),
 }
 
+#[derive(Debug, Serialize, Deserialize)]
 pub struct Service {
     config: Config,
     status: ServiceStatus,

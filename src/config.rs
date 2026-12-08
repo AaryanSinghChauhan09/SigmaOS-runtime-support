@@ -33,7 +33,21 @@ impl Config {
         Ok(())
     }
 
-    pub fn from_file(_path: &str) -> Result<Self> {
-        Ok(Self::default())
+    /// Load config from a TOML file.
+    pub fn from_file(path: &str) -> Result<Self> {
+        let text = std::fs::read_to_string(path)?;
+        let cfg: Self =
+            toml::from_str(&text).map_err(|e| ComponentError::Config(format!("{path}: {e}")))?;
+        cfg.validate()?;
+        Ok(cfg)
+    }
+
+    /// Save config to a TOML file.
+    pub fn to_file(&self, path: &str) -> Result<()> {
+        self.validate()?;
+        let text =
+            toml::to_string_pretty(self).map_err(|e| ComponentError::Config(e.to_string()))?;
+        std::fs::write(path, text)?;
+        Ok(())
     }
 }

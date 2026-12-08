@@ -1,4 +1,5 @@
-#[derive(Debug, Clone, PartialEq)]
+use serde::{Deserialize, Serialize};
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub enum SystemState {
     Booting,
     Running,
@@ -6,6 +7,7 @@ pub enum SystemState {
     Halted,
 }
 
+#[derive(Debug, Serialize, Deserialize)]
 pub struct SystemOrchestrator {
     state: SystemState,
     pid: u32,
