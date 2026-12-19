@@ -1,6 +1,6 @@
 ---
 name: sigmaos-runtime-support-maintenance
-description: Maintain SigmaOS-runtime-support (system): Shared runtime primitives extracted from SigmaOS-system: config, error, crypto entropy, klib shims, service, orchestrator
+description: "Maintain SigmaOS-runtime-support (system): Shared runtime primitives extracted from SigmaOS-system: config, error, crypto entropy, klib shims, service, orchestrator"
 ---
 
 # SigmaOS-runtime-support Maintenance & Parity Skill
