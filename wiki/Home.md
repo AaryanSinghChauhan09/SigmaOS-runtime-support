@@ -4,7 +4,7 @@ Shared runtime primitives extracted from SigmaOS-system: config, error, crypto e
 
 ## Overview
 
-`SigmaOS-runtime-support` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-runtime-support` — Shared runtime primitives extracted from SigmaOS-system: config, error, crypto entropy, klib shims, service, orchestrator. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
