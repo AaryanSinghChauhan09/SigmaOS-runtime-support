@@ -4,7 +4,7 @@ Shared runtime primitives extracted from SigmaOS-system: config, error, crypto e
 
 ## Component contract
 
-- **Provides:** runtime-config, component-error, crypto-entropy, klib, service-lifecycle, orchestrator
+- **Provides:** `runtime-config`, `component-error`, `crypto-entropy`, `klib`, `service-lifecycle`, `orchestrator`
 - **Depends on:** serde, thiserror, anyhow, log
 
 ## Engineering principles
