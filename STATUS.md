@@ -19,7 +19,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `runtime-config`, `component-error`, `crypto-entropy`, `klib`, `service-lifecycle`, `orchestrator`
+- **Provides:** runtime-config, component-error, crypto-entropy, klib, service-lifecycle, orchestrator
 - **Consolidation / Suite Status:** Standalone (not part of a consolidated suite in `CONSOLIDATION.toml`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)
