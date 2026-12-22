@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** runtime-config, component-error, crypto-entropy, klib, service-lifecycle, orchestrator
-- **Depends on:** serde, thiserror, anyhow, log
+- **Depends on:** —
 
 ## What's next
 
