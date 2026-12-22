@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** runtime-config, component-error, crypto-entropy, klib, service-lifecycle, orchestrator
+- **Provides:** `runtime-config`, `component-error`, `crypto-entropy`, `klib`, `service-lifecycle`, `orchestrator`
 - **Depends on:** serde, thiserror, anyhow, log
 
 ## What's next
