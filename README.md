@@ -5,7 +5,6 @@
 - **Implementation:** Rust crate — 7 source file(s), ~243 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `runtime-config`, `component-error`, `crypto-entropy`, `klib`, `service-lifecycle`, `orchestrator`
-- **Depends on:** —
 
 ## Quick start
 
