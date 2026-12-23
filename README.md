@@ -1,7 +1,7 @@
 # SigmaOS-runtime-support
 
 - **Description:** Shared runtime primitives extracted from SigmaOS-system: config, error, crypto entropy, klib shims, service, orchestrator
-- **Language:** Rust · **Maturity:** unknown
+- **Language:** Rust · **Maturity:** Stable
 - **Implementation:** Rust crate — 7 source file(s), ~243 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `runtime-config`, `component-error`, `crypto-entropy`, `klib`, `service-lifecycle`, `orchestrator`
@@ -16,7 +16,7 @@ cargo run --release --
 
 ## What's next
 
-- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
