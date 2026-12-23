@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-runtime-support` code, tests, manifes
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "runtime-config", "component-error", "crypto-entropy", "klib", "service-lifecycle", "orchestrator" |
-| **Depends on** | "serde", "thiserror", "anyhow", "log" |
+| **Depends on** | None declared |
 
 ## 2. Current Status
 
