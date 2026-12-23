@@ -79,7 +79,7 @@ This shared runtime library underpins both tracks:
 
 ## What's next
 
-- **Declared maturity:** `stable`
+- **Declared maturity:** `Stable`
 - Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 

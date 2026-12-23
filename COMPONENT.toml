@@ -6,4 +6,4 @@ description = "Shared runtime primitives extracted from SigmaOS-system: config, 
 provides = ["runtime-config", "component-error", "crypto-entropy", "klib", "service-lifecycle", "orchestrator"]
 depends_on = []
 [maturity]
-level = "stable"
+status = "Stable"
