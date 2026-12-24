@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 8 source file(s), ~374 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(status): add Debian-track readiness section (2026-12-23)
+- **Last commit:** chore(manifest): backfill language field (2026-12-23)
 - **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
@@ -26,6 +26,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## What's next
 
 - **Declared maturity:** `Stable`
+- **Test evidence:** GitHub Actions CI workflow present (.github/workflows)
 - Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
